@@ -1,0 +1,55 @@
+<!DOCTYPE html><!--  This site was created in Webflow. https://webflow.com  --><!--  Last Published: Thu Oct 02 2025 10:10:55 GMT+0000 (Coordinated Universal Time)  -->
+<html data-wf-page="689db6405f2c2268d284a56e" data-wf-site="6878fb1dcf6784810cf0f0a1">
+<head>
+  <meta charset="utf-8">
+  <title>Buttons</title>
+  <meta content="Buttons" property="og:title">
+  <meta content="Buttons" property="twitter:title">
+  <meta content="width=device-width, initial-scale=1" name="viewport">
+  <meta content="Webflow" name="generator">
+  <link href="css/normalize.css" rel="stylesheet" type="text/css">
+  <link href="css/webflow.css" rel="stylesheet" type="text/css">
+  <link href="css/david-mwai.webflow.css" rel="stylesheet" type="text/css">
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin="anonymous">
+  <script src="https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js" type="text/javascript"></script>
+  <script type="text/javascript">WebFont.load({  google: {    families: ["Inter:300,regular,500,600,700,800","Bebas Neue:regular","Anton:regular","Space Grotesk:regular","Cinzel Decorative:regular"]  }});</script>
+  <script type="text/javascript">!function(o,c){var n=c.documentElement,t=" w-mod-";n.className+=t+"js",("ontouchstart"in o||o.DocumentTouch&&c instanceof DocumentTouch)&&(n.className+=t+"touch")}(window,document);</script>
+  <link href="images/favicon.png" rel="shortcut icon" type="image/x-icon">
+  <link href="images/webclip.png" rel="apple-touch-icon">
+  <script>
+document.addEventListener("DOMContentLoaded", () => {
+  const stages = document.querySelectorAll(".Holder1.stage-detail"); 
+  const stageNames = document.querySelectorAll(".stage-name");
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        stageNames.forEach(name => name.classList.remove("active"));
+        const index = [...stages].indexOf(entry.target);
+        if (stageNames[index]) {
+          stageNames[index].classList.add("active");
+        }
+      }
+    });
+  }, { threshold: 0.5 });
+  stages.forEach(stage => observer.observe(stage));
+  // Smooth scrolling when clicking stage names
+  stageNames.forEach((el, index) => {
+    el.addEventListener('click', (e) => {
+      e.preventDefault();
+      const target = document.querySelector(`#stage-${index+1}`);
+      if (target) {
+        target.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    });
+  });
+});
+</script>
+  <script src="https://cdn.jsdelivr.net/npm/@flowbase-co/boosters-custom-slider-webflow@2.0.3/dist/custom-slider.js" type="text/javascript" integrity="sha384-7VIcNH3+uE6+4YCPL9kamr32CspEcYVbVhUuMFdYkCyek8tsaoh7PHi/Qe7qbsth" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@flowbase-co/boosters-carousel-ticker@1.3.3/dist/carousel-ticker.js" type="text/javascript" integrity="sha384-KD0ti3dyN68nyVKMkol+NwdznZeOBUdI2k64A6Me3wCh+PANgAOY5pc36m437da9" crossorigin="anonymous"></script>
+</head>
+<body>
+  <script src="https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=6878fb1dcf6784810cf0f0a1" type="text/javascript" integrity="sha256-9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0=" crossorigin="anonymous"></script>
+  <script src="js/webflow.js" type="text/javascript"></script>
+</body>
+</html>
